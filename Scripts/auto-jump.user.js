@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         自动跳转目标网站
-// @namespace    https://raw.githubusercontent.com/LuanJian/my-userscripts/refs/heads/main/Scripts/auto-jump.user.js
+// @namespace    https://raw.githubusercontent.com/LuanJian/My-UserScripts/refs/heads/main/Scripts/auto-jump.user.js
 // @version      0.1
 // @description  自动跳转到 URL 中 target 参数指定的网站，绕过二次确认页面
 // @author       亦木

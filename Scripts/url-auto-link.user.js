@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         自动识别网址并转换为超链接
-// @namespace    https://raw.githubusercontent.com/LuanJian/my-userscripts/refs/heads/main/Scripts/url-auto-link.user.js
+// @namespace    https://raw.githubusercontent.com/LuanJian/My-UserScripts/refs/heads/main/Scripts/url-auto-link.user.js
 // @version      0.1
 // @description  自动识别页面中的 URL 并将其转换为可点击的超链接
 // @author       亦木

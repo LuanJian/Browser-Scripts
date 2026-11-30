@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         自动播放下一集
-// @namespace    https://raw.githubusercontent.com/LuanJian/my-userscripts/refs/heads/main/Scripts/gying-auto-next.user.js
+// @namespace    https://raw.githubusercontent.com/LuanJian/My-UserScripts/refs/heads/main/Scripts/gying-auto-next.user.js
 // @version      1.0
 // @description  观影GYING网站视频播放结束后自动播放下一集
 // @author       亦木
