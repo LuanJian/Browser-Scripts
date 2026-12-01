@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         京东搜索自营商品
+// @name         京东搜索自营
 // @namespace    https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/jd-search-self.user.js
-// @version      1.0
+// @version      1.1
 // @description  搜索结果出现后，自动打开「自营/旗舰」，勾选「京东自营」并点击确定
 // @author       LuanJian
 // @match        *://search.jd.com/*

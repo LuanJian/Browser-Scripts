@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         自动识别网址并转换为超链接
+// @name         转换为超链接
 // @namespace    https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/url-auto-link.user.js
-// @version      1.1
+// @version      1.2
 // @description  自动识别页面中的 URL 并将其转换为可点击的超链接
 // @author       LuanJian
 // @match        *://*/*
