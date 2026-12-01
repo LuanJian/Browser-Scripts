@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         自动播放下一集
 // @namespace    https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/gying-auto-next.user.js
-// @version      1.0
+// @version      1.1
 // @description  观影GYING网站视频播放结束后自动播放下一集
 // @author       LuanJian
 // @match        https://www.gying.si/*
@@ -97,9 +97,16 @@
         return null;
     }
 
+    let nextLock = false;
+
     function clickNextEpisode() {
+        if (nextLock) return false;
         const nextButton = findNextEpisodeButton();
         if (nextButton) {
+            nextLock = true;
+            setTimeout(() => {
+                nextLock = false;
+            }, 5000);
             console.log('[自动播放下一集] 找到下一集按钮，准备点击');
             nextButton.click();
             setTimeout(() => {
@@ -132,12 +139,14 @@
             return;
         }
 
-        video.addEventListener('ended', () => {
-            console.log('[自动播放下一集] 视频播放结束，尝试播放下一集');
-            setTimeout(clickNextEpisode, 1000);
-        });
-
-        console.log('[自动播放下一集] 视频结束监听器已设置');
+        if (!video.hasAttribute('data-ended-listener')) {
+            video.setAttribute('data-ended-listener', 'true');
+            video.addEventListener('ended', () => {
+                console.log('[自动播放下一集] 视频播放结束，尝试播放下一集');
+                setTimeout(clickNextEpisode, 1000);
+            });
+            console.log('[自动播放下一集] 视频结束监听器已设置');
+        }
 
         if (document.querySelector('.dplayer')) {
             setupDPlayerListener();
@@ -146,7 +155,8 @@
 
     function setupDPlayerListener() {
         const dp = document.querySelector('.dplayer');
-        if (dp && dp.dplayer) {
+        if (dp && dp.dplayer && !dp.dataset.nextListener) {
+            dp.dataset.nextListener = '1';
             dp.dplayer.on('ended', () => {
                 console.log('[自动播放下一集] DPlayer视频播放结束，尝试播放下一集');
                 setTimeout(clickNextEpisode, 1000);
@@ -161,7 +171,6 @@
                 if (mutation.addedNodes.length > 0) {
                     const video = findVideoElement();
                     if (video && !video.hasAttribute('data-ended-listener')) {
-                        video.setAttribute('data-ended-listener', 'true');
                         setupVideoEndedListener();
                     }
 

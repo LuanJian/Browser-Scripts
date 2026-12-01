@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         自动识别网址并转换为超链接
 // @namespace    https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/url-auto-link.user.js
-// @version      1.0
+// @version      1.1
 // @description  自动识别页面中的 URL 并将其转换为可点击的超链接
 // @author       LuanJian
 // @match        *://*/*
@@ -18,6 +18,7 @@
         const text = node.textContent;
         if (!text.includes('http://') && !text.includes('https://')) return;
 
+        urlRegex.lastIndex = 0;
         let match, lastIndex = 0, hasChanges = false;
         const fragment = document.createDocumentFragment();
 

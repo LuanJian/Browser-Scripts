@@ -4,9 +4,9 @@
 
 ## 安装插件
     
-为了正常添加并使用下方的脚本，请确保您的浏览器已安装以下任意一款脚本管理器。  
-    
-[ScriptCat](https://docs.scriptcat.org/) 、[Tampermonkey](https://www.tampermonkey.net/) 、[Violentmonkey](https://violentmonkey.github.io/)、[Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/)、[Userscripts](https://apps.apple.com/us/app/userscripts/id1463298887)  
+这些脚本按 [ScriptCat](https://docs.scriptcat.org/) 编写，请优先使用它。
+
+[Tampermonkey](https://www.tampermonkey.net/) 和 [Violentmonkey](https://violentmonkey.github.io/) 可作为备选。[Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/) 与 [Userscripts](https://apps.apple.com/us/app/userscripts/id1463298887) 对 `GM_*`、`@crontab` 支持不完整，定时签到等脚本可能无法运行。  
     
 ## 安装脚本
     
@@ -19,17 +19,17 @@
 | **跳转目标网站** | 自动跳转到 URL 中 target 参数指定的网站，绕过二次确认页面 | **[安装](https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/auto-jump.user.js)** |    
 | **转换为超链接** | 自动识别页面中的 URL 并将其转换为可点击的超链接 | **[安装](https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/url-auto-link.user.js)** |
 | **NoCode.cn 签到** | 每日默认打开 1 次网站完成签到，能够领取 10 次对话次数 | **[安装](https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/nocode-daily-open.user.js)** |
-| **VS Code 离线插件下载** | 在 VS Marketplace 插件页添加下载按钮 | **[安装](https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/download-vsix.user.js)** |
+| **VS Code 插件下载** | 在 VS Marketplace 插件页添加下载按钮 | **[安装](https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/download-vsix.user.js)** |
 | **京东搜索自营** | 搜索完成后自动勾选「自营/旗舰 → 京东自营」并确定，只看自营商品 | **[安装](https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/jd-search-self.user.js)** |
-| **Microsoft Store 离线包** | 在商店网页搜索应用并获取离线安装包，支持按架构挑选依赖并生成安装脚本 | **[安装](https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/msstore-offline.user.js)** |
+| **MS 离线包下载** | 在商店网页搜索应用并获取离线安装包，支持按架构挑选依赖并生成安装脚本 | **[安装](https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/msstore-offline.user.js)** |
     
-> **提示提示**：安装后可在脚本控制台中的"已安装脚本"列表中找到并管理此脚本。
+> **提示**：安装后可在脚本控制台中的"已安装脚本"列表中找到并管理此脚本。
     
 ## 补充说明
     
 部分脚本因调用第三方接口，可能会展示广告内容，请注意此类广告均不可信，务必提高警惕以避免遭受诈骗！
     
-本脚本仅供学习交流使用，严禁用于任何商业用途。不保证脚本稳定可用，会尽量抽时间进行维护，请耐心等待！
+这些脚本仅供学习交流使用，严禁用于任何商业用途。不保证脚本稳定可用，会尽量抽时间进行维护，请耐心等待！
 
 ## 其他脚本库
 
