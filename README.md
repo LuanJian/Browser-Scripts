@@ -21,6 +21,7 @@
 | **NoCode.cn 签到** | 每日默认打开 1 次网站完成签到，能够领取 10 次对话次数 | **[安装](https://raw.githubusercontent.com/LuanJian/My-UserScripts/refs/heads/main/Scripts/nocode-daily-open.user.js)** |
 | **VS Code 离线插件下载** | 在 VS Marketplace 插件页添加下载按钮 | **[安装](https://raw.githubusercontent.com/LuanJian/My-UserScripts/refs/heads/main/Scripts/download-vsix.user.js)** |
 | **京东搜索自营** | 将京东搜索按钮改为"搜索自营"，搜索时自动添加"京东自营"关键词，只看自营商品 | **[安装](https://raw.githubusercontent.com/LuanJian/My-UserScripts/refs/heads/main/Scripts/jd_search_self.user.js)** |
+| **Microsoft Store 离线包** | 在商店网页搜索应用并获取离线安装包，支持按架构挑选依赖并生成安装脚本 | **[安装](https://raw.githubusercontent.com/LuanJian/My-UserScripts/refs/heads/main/Scripts/msstore-offline.user.js)** |
     
 > **提示提示**：安装后可在脚本控制台中的"已安装脚本"列表中找到并管理此脚本。
     
