@@ -1,17 +1,24 @@
 // ==UserScript==
 // @name         自动播放下一集
 // @namespace    https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/gying-auto-next.user.js
-// @version      1.1
-// @description  观影GYING网站视频播放结束后自动播放下一集
+// @version      1.2
+// @description  观影网站视频播放结束后自动播放下一集
 // @author       LuanJian
-// @match        https://www.gying.si/*
-// @match        https://www.gying.org/*
-// @match        https://www.gying.net/*
-// @match        https://www.gying.in/*
-// @match        https://www.gying.st/*
-// @match        https://www.gyg.la/*
-// @match        https://www.gyg.si/*
-// @match        https://www.gyg.st/*
+// @match        https://教父.com/*
+// @match        https://xn--wcv59z.com/*
+// @match        https://星际穿越.com/*
+// @match        https://xn--kivn76b41nnhi.com/*
+// @match        https://盗梦空间.com/*
+// @match        https://xn--10vr61a3xc5x3b.com/*
+// @match        https://黑客帝国.com/*
+// @match        https://xn--vcsx1ip8b8w4i.com/*
+// @match        https://阿甘正传.com/*
+// @match        https://xn--dpqv20e8ug6r8a.com/*
+// @match        https://肖申克的救赎.com/*
+// @match        https://xn--74qz10cqsltibh40akss.com/*
+// @match        https://hgeme.com/*
+// @match        https://hgeme.net/*
+// @match        https://hgeme.org/*
 // @grant        none
 // @run-at       document-end
 // ==/UserScript==
@@ -20,19 +27,27 @@
     'use strict';
 
     const SUPPORTED_DOMAINS = [
-        'www.gying.si',
-        'www.gying.org',
-        'www.gying.net',
-        'www.gying.in',
-        'www.gying.st',
-        'www.gyg.la',
-        'www.gyg.si',
-        'www.gyg.st'
+        '教父.com',
+        '星际穿越.com',
+        '盗梦空间.com',
+        '黑客帝国.com',
+        '阿甘正传.com',
+        '肖申克的救赎.com',
+        'hgeme.com',
+        'hgeme.net',
+        'hgeme.org'
     ];
 
     function isSupportedDomain() {
-        const hostname = window.location.hostname;
-        return SUPPORTED_DOMAINS.includes(hostname);
+        const host = window.location.hostname.toLowerCase();
+        return SUPPORTED_DOMAINS.some((name) => {
+            if (host === name.toLowerCase()) return true;
+            try {
+                return host === new URL('https://' + name).hostname.toLowerCase();
+            } catch (e) {
+                return false;
+            }
+        });
     }
 
     function findVideoElement() {
