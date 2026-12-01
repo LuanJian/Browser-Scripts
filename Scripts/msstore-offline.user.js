@@ -1,9 +1,9 @@
 // ==UserScript==
 // @name         Microsoft Store 应用下载离线包
-// @namespace    https://raw.githubusercontent.com/LuanJian/My-UserScripts/refs/heads/main/Scripts/msstore-offline.user.js
-// @version      2.0.0
-// @description  在 Microsoft 商店网页版搜索应用，点卡片上的 ⤓ 按钮（或在应用详情页点「获取下载链接」），自动跳到 store.rg-adguard.net（单包直链）或 store.uupdump.cn（离线安装包 / 多通道）取包。支持按本机架构挑出「应用包 + 依赖包」并生成「下载 + 校验 + 依序安装」的 PowerShell 脚本，还能在 uupdump 上对比 Fast / Slow / RP / Retail 四个通道的可用性，解决「只拿到一个链接 / 只有一个通道」导致装不上包的问题。
-// @author       -
+// @namespace    https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/msstore-offline.user.js
+// @version      1.0
+// @description  在 Microsoft 商店网页版搜索应用，点卡片上的 ⤓ 按钮（或在应用详情页点「获取下载链接」），自动跳到 store.rg-adguard.net（单包直链）或 store.uupdump.cn（离线安装包 / 多通道）取包
+// @author       LuanJian
 // @match        https://apps.microsoft.com/*
 // @match        https://store.rg-adguard.net/*
 // @match        https://store.uupdump.cn/*

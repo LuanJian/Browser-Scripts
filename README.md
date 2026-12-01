@@ -1,4 +1,4 @@
-# My-UserScripts
+# browser-scripts
 
 个人自用的油猴脚本合集。
 
@@ -14,14 +14,14 @@
     
 | 脚本名称 | 脚本功能 | 脚本链接 |
 | :----: | :----: | :----: |  
-| **视频解析器** | 在视频网站左上角添加“解析视频”按钮，可解析观看会员视频 | **[安装](https://raw.githubusercontent.com/LuanJian/My-UserScripts/refs/heads/main/Scripts/video-parser.user.js)** |    
-| **自动播放下一集** | 观影 GYING 网站视频播放结束后自动播放下一集 | **[安装](https://raw.githubusercontent.com/LuanJian/My-UserScripts/refs/heads/main/Scripts/gying-auto-next.user.js)** |   
-| **跳转目标网站** | 自动跳转到 URL 中 target 参数指定的网站，绕过二次确认页面 | **[安装](https://raw.githubusercontent.com/LuanJian/My-UserScripts/refs/heads/main/Scripts/auto-jump.user.js)** |    
-| **转换为超链接** | 自动识别页面中的 URL 并将其转换为可点击的超链接 | **[安装](https://raw.githubusercontent.com/LuanJian/My-UserScripts/refs/heads/main/Scripts/url-auto-link.user.js)** |
-| **NoCode.cn 签到** | 每日默认打开 1 次网站完成签到，能够领取 10 次对话次数 | **[安装](https://raw.githubusercontent.com/LuanJian/My-UserScripts/refs/heads/main/Scripts/nocode-daily-open.user.js)** |
-| **VS Code 离线插件下载** | 在 VS Marketplace 插件页添加下载按钮 | **[安装](https://raw.githubusercontent.com/LuanJian/My-UserScripts/refs/heads/main/Scripts/download-vsix.user.js)** |
-| **京东搜索自营** | 将京东搜索按钮改为"搜索自营"，搜索时自动添加"京东自营"关键词，只看自营商品 | **[安装](https://raw.githubusercontent.com/LuanJian/My-UserScripts/refs/heads/main/Scripts/jd_search_self.user.js)** |
-| **Microsoft Store 离线包** | 在商店网页搜索应用并获取离线安装包，支持按架构挑选依赖并生成安装脚本 | **[安装](https://raw.githubusercontent.com/LuanJian/My-UserScripts/refs/heads/main/Scripts/msstore-offline.user.js)** |
+| **视频解析器** | 在视频网站左上角添加“解析视频”按钮，可解析观看会员视频 | **[安装](https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/video-parser.user.js)** |    
+| **自动播放下一集** | 观影 GYING 网站视频播放结束后自动播放下一集 | **[安装](https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/gying-auto-next.user.js)** |   
+| **跳转目标网站** | 自动跳转到 URL 中 target 参数指定的网站，绕过二次确认页面 | **[安装](https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/auto-jump.user.js)** |    
+| **转换为超链接** | 自动识别页面中的 URL 并将其转换为可点击的超链接 | **[安装](https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/url-auto-link.user.js)** |
+| **NoCode.cn 签到** | 每日默认打开 1 次网站完成签到，能够领取 10 次对话次数 | **[安装](https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/nocode-daily-open.user.js)** |
+| **VS Code 离线插件下载** | 在 VS Marketplace 插件页添加下载按钮 | **[安装](https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/download-vsix.user.js)** |
+| **京东搜索自营** | 搜索完成后自动勾选「自营/旗舰 → 京东自营」并确定，只看自营商品 | **[安装](https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/jd-search-self.user.js)** |
+| **Microsoft Store 离线包** | 在商店网页搜索应用并获取离线安装包，支持按架构挑选依赖并生成安装脚本 | **[安装](https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/msstore-offline.user.js)** |
     
 > **提示提示**：安装后可在脚本控制台中的"已安装脚本"列表中找到并管理此脚本。
     

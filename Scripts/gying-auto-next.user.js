@@ -1,9 +1,9 @@
 // ==UserScript==
 // @name         自动播放下一集
-// @namespace    https://raw.githubusercontent.com/LuanJian/My-UserScripts/refs/heads/main/Scripts/gying-auto-next.user.js
+// @namespace    https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/gying-auto-next.user.js
 // @version      1.0
 // @description  观影GYING网站视频播放结束后自动播放下一集
-// @author       亦木
+// @author       LuanJian
 // @match        https://www.gying.si/*
 // @match        https://www.gying.org/*
 // @match        https://www.gying.net/*
@@ -16,7 +16,7 @@
 // @run-at       document-end
 // ==/UserScript==
 
-(function() {
+(function () {
     'use strict';
 
     const SUPPORTED_DOMAINS = [

@@ -1,14 +1,15 @@
 // ==UserScript==
 // @name         自动识别网址并转换为超链接
-// @namespace    https://raw.githubusercontent.com/LuanJian/My-UserScripts/refs/heads/main/Scripts/url-auto-link.user.js
-// @version      0.1
+// @namespace    https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/url-auto-link.user.js
+// @version      1.0
 // @description  自动识别页面中的 URL 并将其转换为可点击的超链接
-// @author       亦木
+// @author       LuanJian
 // @match        *://*/*
 // @grant        none
+// @run-at       document-idle
 // ==/UserScript==
 
-(function() {
+(function () {
     'use strict';
 
     const urlRegex = /(https?:\/\/[^\s]{2,200})/g;

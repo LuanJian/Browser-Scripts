@@ -1,15 +1,15 @@
 // ==UserScript==
 // @name         VS Code 离线插件下载
-// @namespace    https://raw.githubusercontent.com/LuanJian/My-UserScripts/refs/heads/main/Scripts/download-vsix.user.js
-// @version      1.1
+// @namespace    https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/download-vsix.user.js
+// @version      1.0
 // @description  在 VS Marketplace 插件页添加下载按钮，直接解析下载 .vsix 文件或跳转到 Open-VSX 插件页面下载
-// @author       亦木
+// @author       LuanJian
 // @match        https://marketplace.visualstudio.com/items?*
 // @grant        none
 // @run-at       document-end
 // ==/UserScript==
 
-(function() {
+(function () {
     'use strict';
 
     function getPluginName() {
