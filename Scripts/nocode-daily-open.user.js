@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         NoCode.cn 签到
-// @namespace    https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/nocode-daily-open.user.js
+// @namespace    https://raw.githubusercontent.com/LuanJian/Browser-Scripts/refs/heads/main/Scripts/nocode-daily-open.user.js
 // @version      1.0
 // @description  每天自动打开 NoCode 网站一次，领取每日 10 次对话次数
 // @author       LuanJian

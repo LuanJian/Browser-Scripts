@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         MS 离线包下载
-// @namespace    https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/msstore-offline.user.js
+// @namespace    https://raw.githubusercontent.com/LuanJian/Browser-Scripts/refs/heads/main/Scripts/msstore-offline.user.js
 // @version      1.1
 // @description  在 Microsoft 商店网页版搜索应用，点卡片上的 ⤓ 按钮（或在应用详情页点「获取下载链接」），自动跳到 store.rg-adguard.net（单包直链）或 store.uupdump.cn（离线安装包 / 多通道）取包
 // @author       LuanJian

@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         扫码转存链接
-// @namespace    https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/scan-save-link.user.js
+// @namespace    https://raw.githubusercontent.com/LuanJian/Browser-Scripts/refs/heads/main/Scripts/scan-save-link.user.js
 // @version      1.1
 // @description  识别「手机扫码转存」里的二维码，并在按钮下方标出可点击的网址
 // @author       LuanJian

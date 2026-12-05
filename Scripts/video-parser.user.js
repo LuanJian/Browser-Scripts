@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         视频解析器
-// @namespace    https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/video-parser.user.js
+// @namespace    https://raw.githubusercontent.com/LuanJian/Browser-Scripts/refs/heads/main/Scripts/video-parser.user.js
 // @version      1.0
 // @description  在主流视频网站左上角添加「解析视频」按钮，选择解析接口观看视频
 // @author       LuanJian
