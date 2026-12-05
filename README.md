@@ -22,6 +22,7 @@
 | **VS Code 插件下载** | 在 VS Marketplace 插件页添加下载按钮 | **[安装](https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/download-vsix.user.js)** |
 | **京东搜索自营** | 搜索完成后自动勾选「自营/旗舰 → 京东自营」并确定，只看自营商品 | **[安装](https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/jd-search-self.user.js)** |
 | **MS 离线包下载** | 在商店网页搜索应用并获取离线安装包，支持按架构挑选依赖并生成安装脚本 | **[安装](https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/msstore-offline.user.js)** |
+| **扫码转存链接** | 识别「手机扫码转存」里的二维码，并在按钮下方标出可点击的网址 | **[安装](https://raw.githubusercontent.com/LuanJian/browser-scripts/refs/heads/main/Scripts/scan-save-link.user.js)** |
     
 > **提示**：安装后可在脚本控制台中的"已安装脚本"列表中找到并管理此脚本。
     
